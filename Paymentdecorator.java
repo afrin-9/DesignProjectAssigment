@@ -1,11 +1,3 @@
-// ─────────────────────────────────────────────────────────────
-// FILE 2: PaymentDecorator.java
-// Pattern: DECORATOR
-// Purpose: Wraps a PaymentStrategy to add cross-cutting
-//          concerns — fraud detection and audit logging —
-//          without modifying the original strategy classes.
-// ─────────────────────────────────────────────────────────────
-
 abstract class PaymentDecorator implements PaymentStrategy {
     protected final PaymentStrategy wrapped;
 

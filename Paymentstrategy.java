@@ -1,10 +1,3 @@
-// ─────────────────────────────────────────────────────────────
-// FILE 1: PaymentStrategy.java
-// Pattern: STRATEGY
-// Purpose: Defines the payment algorithm interface and all
-//          concrete payment methods (Cash, Card, QR)
-// ─────────────────────────────────────────────────────────────
-
 interface PaymentStrategy {
     boolean pay(double amount);
     String methodName();
